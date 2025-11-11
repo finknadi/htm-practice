@@ -1,0 +1,137 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+} 
+
+body {
+  background-color: #0c0117;
+  color: white;
+   font-family: "Montserrat", sans-serif;
+} 
+
+
+
+li,
+p,
+button {
+  color: white;
+} 
+
+.container {
+    padding: 0 80px;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.header {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  padding: 50px 0;
+  margin: 0 auto;
+}
+
+.logo {
+  margin-right: 160px;
+  width: 200px;
+}
+
+.navigation {
+  display: flex;
+  column-gap: 28px;
+  list-style: none;
+}
+
+.nav-element {
+  margin-right: 28px;
+}
+
+.cta-button {
+  margin-left: 57px;
+  display: block;
+  padding: 10px 32px;
+  border-radius: 40px;
+  border: none;
+  background: violet;
+} 
+
+
+
+.hero-container {
+    display: flex;
+}
+
+.hero-image {
+    background-position: center;
+    background-image: url("./img/me.png");
+    background-repeat: no-repeat;
+    width: 640px;
+    height: 640px;
+    background-size: cover;
+    
+}
+
+.hero-text {
+    max-width: 580px;
+}
+
+.bg-gradient {
+    
+}
+
+.hero-descreption {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.hero-subtitle {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 42px 0 18px 0;
+    background: linear-gradient(
+        90.63deg,
+       violet
+    ); 
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-title {
+    font-size: 96px;
+    font-weight: 800;
+    text-transform: uppercase;
+} 
+
+@media (max-width: 600px) {
+    .navigation {
+        display: none;
+    }
+
+    .hero-container {
+        flex-direction: column;
+    } 
+
+    .hero-title {
+        text-align: center;
+    } 
+
+    .hero-descreption {
+        text-align: center;
+    }
+
+    .hero-subtitle {
+        text-align: center;
+    }
+} 
+
+@media (min-width: 600px) and (max-width: 1000px) {
+   .hero-text {
+    width: 60%
+   }
+} 
+
